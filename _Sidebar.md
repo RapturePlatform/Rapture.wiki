@@ -1,12 +1,12 @@
-Development
+### Development
 
-[Building]
-[Module walkthrough]
+[Building](Building)
+[Module walkthrough](Module)
 
-Clients
+### Clients
 
-[Java clients]
-[Python clients]
-[Node.js clients]
+[Java clients](Java)
+[Python clients](Python)
+[Node.js clients](Node)
 
-API
+### API
