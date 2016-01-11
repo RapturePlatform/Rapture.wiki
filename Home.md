@@ -18,10 +18,19 @@ All data in repositories is referenced through unique URLs which can be passed a
 
 ### Workflow
 
-A workflow 
+A workflow in Rapture is the definition of a sequence of steps that perform some activity. The steps can branch and rejoin - it is not necessarily a linear sequence of actions. Each step in a workflow can involve the running of a script or the execution of custom Java code. Custom java code needs to be from a class that implements a specific interface defined in the codebase. The "return value" of a step is used to determine which of the possible next steps should be executed as part of this instance of a workflow, and this continues until a terminating step is reached. As workflows can be nested, the return value of running a workflow is passed back to its calling workflow.
+
+Workflows are run by invoking an API call (or running an application that will ultimately call that API). A workflow instance is known in Rapture as a "Work Order" and the work order can be initialized with some initial parameters that each step has access to. During execution a step can both read and write to this parameter set, known as the "view" of the work order.
+
+Workflows can also be attached to a schedule and a specific Rapture application (the ScheduleManager) can be used to check and invoke the workflows according to that schedule. API calls are provided for UI applications to manipulate this schedule.
+
+The output of running a workflow (stdout for example) can be captured and stored in a blob document in Rapture for viewing from an operational perspective.
+
 ## Getting Started
 
 ## Developing applications on Rapture
+
+## Reflex - the Rapture scripting language
 
 ## Modifying and extending Rapture
 
