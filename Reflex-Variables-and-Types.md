@@ -84,4 +84,16 @@ A map is initialized using a JSON style format and is best demonstrated through 
     c = { 'one' : 1, 'two' : 2, 'three' : 3 };
     const d = { 'outer' : { 'inner' : true }};
 
+# Simple Examples
+
+Based on our understanding of types and variables, and our simple `println` function, we can create some new Reflex scripts. Here is a longer script that creates some variables and introduces some of the operators that will be expanded upon in the next section.
+
+    // An example Reflex script showing variables and types
+    x = 10;
+    y = "Hello";
+    z = x + 1;
+    println("Z is " + z);
+
+In this example we have defined three variables, `x`, `y` and `z`. `x` and `z` are ultimately numbers and `y` is a string. We create the variable `x` on line 2, and `y` on line 3. `z` is implicitly created as the value of `x+1` (i.e. 11). Finally we print out the value of `z` on line 5, but note that we have used the `+` operator on a string `Z is`) and a number (the variable `z`). In this case Reflex will convert `z` from a number to a string and then append the strings together.
+
 [Back to Overview](Reflex)
