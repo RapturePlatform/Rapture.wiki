@@ -72,3 +72,5 @@ Running the above program in ReflexRunner will print out the string 'Hello, worl
 [User Defined Functions](Reflex User Defined Functions)
 
 [Modules](Reflex Modules)
+
+[Functional Aspects](Reflex Functional Aspects)
