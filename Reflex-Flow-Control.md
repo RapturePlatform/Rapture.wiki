@@ -89,9 +89,9 @@ and a continue example:
            continue;
         end
         res = res + i;
-   end
+    end
 
-   assert(res == [5,6,7,8,9,10]);
+    assert(res == [5,6,7,8,9,10]);
 
 
 [Back to Overview](Reflex)
