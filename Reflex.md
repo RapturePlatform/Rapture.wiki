@@ -63,4 +63,4 @@ Running the above program in ReflexRunner will print out the string 'Hello, worl
 
 [Reflex Variables and Types](Reflex Variables and Types)
 
-[Simple Examples](Reflex Simple Examples)
+[Operators](Reflex Operators)
