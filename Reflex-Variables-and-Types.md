@@ -43,3 +43,45 @@ The string type is initialized through a statement enclosed in either single quo
     c = 'hello, world';
     d = "${a}, ${b}"; // equivalent to the value of c
     const e = "There's a string in here somewhere";
+
+## Number
+
+The number type is initialized through a statement that represents a number - either an integer (a series of digits) or a floating point number through either a series of digits, a decimal point and a further series of digits, or through the definition of a number through scientific notation. If you suffix a number representation with a capital L the number will be locked to an internal integer \index{integer} type, which is useful when using these numbers in native Java calls. If a number must be an integer post assignment you can use the `cast` function to convert it to an explicit integer.
+
+    // Number initializaion
+    a = 10;
+    b = 100.4;
+    const c = 5L;
+    d = 4.5E04; // equivalent to 45000
+
+## Boolean
+
+The boolean type is defined using the keywords `true` and `false`, and of course can be initialized through the use of a boolean statement (see boolean operators in a later section).
+
+    // Boolean initialization
+    a = true;
+    const b = false;
+    c = (1 == 1); // c == true
+
+## List
+
+The list type is defined using square brackets, with elements of the list being separated by commas. The elements can be any expression which includes the name of an existing (pre-defined) variable.
+
+    // List initialization
+    a = []; // An empty list
+    const b = [1, 2, 3, 4, 5]; 
+    c = ['A string', 1, []]; // A list of a string, a number, and an empty list
+
+## Map
+
+A map is initialized using a JSON style format and is best demonstrated through example.
+
+    // Map initialization
+    a = {}; // An empty map
+    b = { 'a' : 4 }; // A map containing a 
+                     // single entry, with 
+                     // the key 'a' and the value 4
+    c = { 'one' : 1, 'two' : 2, 'three' : 3 };
+    const d = { 'outer' : { 'inner' : true }};
+
+[Back to Overview](Reflex)
