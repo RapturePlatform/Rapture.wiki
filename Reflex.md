@@ -74,3 +74,6 @@ Running the above program in ReflexRunner will print out the string 'Hello, worl
 [Modules](Reflex Modules)
 
 [Functional Aspects](Reflex Functional Aspects)
+
+[Suspension and Coordination](Reflex Suspension)
+
