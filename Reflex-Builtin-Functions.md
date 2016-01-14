@@ -44,129 +44,94 @@ The `typeof` function can be used to determine the type of an expression, which 
 | Null value | "null" |
 | All else | "object" |
 
-An example of the use of \Verb+typeof+ function is shown below:
+An example of the use of `typeof` function is shown below:
 
-\begin{lstlisting}[caption={Typeof example}]
-// typeof example
-a = "This is a string";
+    // typeof example
+    a = "This is a string";
 
-if typeof(a) == "string" do
-   println("Yes, 'a' is a string");
-end
+    if typeof(a) == "string" do
+       println("Yes, 'a' is a string");
+    end
 
-\end{lstlisting}
+## assert
 
-\section{Assert}
-\index{assert}
-\begin{Verbatim}
-assert( boolean-expression )
-\end{Verbatim}
+    assert( boolean-expression )
 
-The \Verb+assert+ function is used to test its single parameter for truth. If the expression does not evaluate to true the \Reflex script will abort abnormally.
+The `assert` function is used to test its single parameter for truth. If the expression does not evaluate to true the Reflex script will abort abnormally.
 
-\begin{lstlisting}[caption={Assert example}]
-// assert example
+    // assert example
 
-assert(true);
-assert(typeof(" ") == "string");
+    assert(true);
+    assert(typeof(" ") == "string");
 
-\end{lstlisting}
 
-\section{Size}
-\index{size}
+## size
 
-\begin{Verbatim}
-size( list-expression | string-expression )
-\end{Verbatim}
+    size( list-expression | string-expression )
 
-The \Verb+size+ function returns the size of its single parameter. It is only applicable for strings and lists. For a string the size is the length of the string, for a list it is the size of the list (the number of elements in the list). For convenience, \verb+size(null)+ evaluates to zero.
+The `size` function returns the size of its single parameter. It is only applicable for strings and lists. For a string the size is the length of the string, for a list it is the size of the list (the number of elements in the list). For convenience, `size(null)` evaluates to zero.
 
-\begin{lstlisting}[caption={Size example}]
-// size example
-a = [1,2,3,4];
+    // size example
+    a = [1,2,3,4];
 
-if sizeof(a) == 4 do
-   println("Yes, that list has four elements");
-end
+    if sizeof(a) == 4 do
+       println("Yes, that list has four elements");
+    end
 
-\end{lstlisting}
-\section{Keys}
-\index{keys}
+## keys
 
-\begin{Verbatim}
-keys( map-expression )
-\end{Verbatim}
+    keys( map-expression )
 
-The \Verb+keys+ function takes a single map parameter, and returns a list of strings that corresponds to the keys of the associative map. It is useful when you need to iterate over a map.
+The `keys` function takes a single map parameter, and returns a list of strings that corresponds to the keys of the associative map. It is useful when you need to iterate over a map.
 
-\begin{lstlisting}[caption={Keys example}]
-// keys example
+    // keys example
 
-a = { 'one' : 1, 'two' : 2 };
-b = keys(a);
+    a = { 'one' : 1, 'two' : 2 };
+    b = keys(a);
 
-for k in b do
-   println("Key = " + k + ", value is " + b[k]);
-end
+    for k in b do
+       println("Key = " + k + ", value is " + b[k]);
+    end
 
-\end{lstlisting}
+## debug
 
-\section{Debug}
-\index{debug}
+    debug( expression )
 
-\begin{Verbatim}
-debug( expression )
-\end{Verbatim}
+The `debug` function works in a similar way to the `println` function, except that the output is sent to any attached debugger instead of to the console. In some Reflex installations this will mean the same thing.
 
-The \Verb+debug+ function works in a similar way to the \verb+println+ function, except that the output is sent to any attached debugger instead of to the console. In some \Reflex installations this will mean the same thing.
+    // debug example
 
-\begin{lstlisting}[caption={Debug example}]
-// debug example
+    println("This will appear in one place");
+    debug("This will appear in the debugger");
 
-println("This will appear in one place");
-debug("This will appear in the debugger");
+## date
 
-\end{lstlisting}
+    date( )
+    date( string-expression )
 
-\section{Date}
-\index{date}
+The `date` function returns a date object. If called with zero parameters the object will be initialized to the current date. It can also take a single string parameter which must be a date formatted as "yyyyMMdd". The date object will be initialized to the date represented by that string.
 
-\begin{Verbatim}
-date( )
-date( string-expression )
-\end{Verbatim}
 
-The \Verb+date+ function returns a date object. If called with zero parameters the object will be initialized to the current date. It can also take a single string parameter which must be a date formatted as "yyyyMMdd". The date object will be initialized to the date represented by that string.
+    today = date();
+    aRealDate = date('20120101');
 
-\begin{lstlisting}[caption={Date example}]
+    println("Today is " + today + ", today is fun");
+    println("The start of the year 2012 is " + aRealDate);
 
-today = date();
-aRealDate = date('20120101');
 
-println("Today is " + today + ", today is fun");
-println("The start of the year 2012 is " + aRealDate);
+## time
 
-\end{lstlisting}
+    time( )
+    time( string-expession )
 
-\section{Time}
-\index{time}
+The `time` function returns a time object. If called with zero parameters the object will be initialized to the current time. It can also take a single string parameter which must be a time formatted as "HH:mm:ss". The time object will be initialized to the time represented by that string.
 
-\begin{Verbatim}
-time( )
-time( string-expession )
-\end{Verbatim}
+    // time example
 
-The \Verb+time+ function returns a time object. If called with zero parameters the object will be initialized to the current time. It can also take a single string parameter which must be a time formatted as "HH:mm:ss". The time object will be initialized to the time represented by that string.
+    now = time();
+    then = time('11:00:01');
 
-\begin{lstlisting}[caption={Time example}]
-// time example
-
-now = time();
-then = time('11:00:01');
-
-println("What time is now? " + now);
-
-\end{lstlisting}
+    println("What time is now? " + now);
 
 \section{ReadDir}
 \index{readdir}
@@ -315,7 +280,7 @@ b = [3,4,5];
 un = unique(a,b);
 
 println("unique is " + un);
-// Returns 1,2,4,5 
+// Returns 1,2,4,5
 \end{lstlisting}
 The function works on lists of numbers or lists of strings.
 \section{Json}
@@ -446,7 +411,7 @@ wait( string, int, int )
 wait( process )
 \end{Verbatim}
 
-The \Verb+wait+ function is a convenience function that waits for a document to exist in \Rapture. The document name is provided in the first parameter and the optional second and third parameters control the retry interval (wait between checks) and retry count (how many times to check). The return value for the function is either the contents of the document (as a map) or null (if the document did not exist after the interval requested). 
+The \Verb+wait+ function is a convenience function that waits for a document to exist in \Rapture. The document name is provided in the first parameter and the optional second and third parameters control the retry interval (wait between checks) and retry count (how many times to check). The return value for the function is either the contents of the document (as a map) or null (if the document did not exist after the interval requested).
 
 Finally, \Verb+wait+ can also be used to wait on a process object returned by the \verb+spawn+ command.
 
@@ -558,14 +523,14 @@ println("Here is a list of random numbers - " + values);
 
 \begin{Verbatim}
 spawn( list-expression )
-spawn( list-expression, map-expression, file-expression) 
+spawn( list-expression, map-expression, file-expression)
 \end{Verbatim}
 
 The \Verb+spawn+ command, where supported, provides a mechansim for spawning a child process. The return value is a special \emph{process} object that can be used in a \emph{pull} context (to retrieve the standard output from the process) and by the \verb+wait+ function to wait for it to finish.
 
 The first parameter to the spawn command is a list of parameters to pass to the process. The first member of this list is the process to execute, the rest are parameters to pass to this process.
 
-The second parameter is a map expression that defines the \emph{environment} of the process. 
+The second parameter is a map expression that defines the \emph{environment} of the process.
 
 The third parameter is a file object that defines the folder the process should be run in.
 
@@ -639,8 +604,8 @@ mylib = lib('rapture.addins.BloombergData');
 \index{call}
 
 \begin{Verbatim}
-result = call( library-expression, 
-               string-expression, 
+result = call( library-expression,
+               string-expression,
                map-expression )
 \end{Verbatim}
 
@@ -749,7 +714,7 @@ assert(c == { 'one' : '1' });
 \begin{Verbatim}
 value = archive( string-expression )
 \end{Verbatim}
-The \Verb+archive+ command is used to create a special type of \verb+file+ object that tracks a ZIP archive. You can interact with the object in either read mode or write mode. 
+The \Verb+archive+ command is used to create a special type of \verb+file+ object that tracks a ZIP archive. You can interact with the object in either read mode or write mode.
 \subsection{Write Mode}
 In write mode you use the push operator (\Verb+-->+) to send either a simple map to an entry in the file or a two element list - the first element being the name of the entry and the second element being the map data.
 
