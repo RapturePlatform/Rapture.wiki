@@ -79,3 +79,5 @@ Running the above program in ReflexRunner will print out the string 'Hello, worl
 
 [Reflex Page Scripting](Reflex Page Scripting)
 
+[Built in Functions](Reflex Builtin Functions)
+
