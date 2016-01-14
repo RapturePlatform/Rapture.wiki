@@ -2,7 +2,7 @@
 
 The Rapture API is broken down into sections. These sections are shown below:
 
-(authentication)[_authentication]
+[authentication](_authentication)
 
 (activity)[_actvity]
 
