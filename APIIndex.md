@@ -2,69 +2,67 @@
 
 The Rapture API is broken down into sections. These sections are shown below:
 
-[authentication](_authentication)
+[activity](API-activity)
 
-(activity)[_actvity]
+[admin](API-admin)
 
-(admin)[_admin]
+[async](API-async)
 
-(async)[_async]
+[audit](API-audit)
 
-(audit)[_audit]
+[blob](API-blob)
 
-  (blob)[_blob]
+[bootstrap](API-bootstrap)
 
-  (bootstrap)[_bootstrap]
+[decision](API-decision)
 
-  (decision)[_decision]
+[doc](API-doc)
 
-  (doc)[_doc]
+[entitlement](API-entitlement)
 
-  (entitlement)[_entitlement]
+[environment](API-environment)
 
-  (environment)[_environment]
+[event](API-event)
 
-  (event)[_event]
+[fields](API-fields)
 
-  (fields)[_fields]
+[idgen](API-idgen)
 
-  (idgen)[_idgen]
+[index](API-index)
 
-  (index)[_index]
+[jar](API-jar)
 
-  (jar)[_jar]
+[lock](API-lock)
 
-  (lock)[_lock]
+[mailbox](API-mailbox)
 
-  (mailbox)[_mailbox]
+[notification](API-notification)
 
-  (notification)[_notification]
+[pipeline](API-pipeline)
 
-  (pipeline)[_pipeline]
+[plugin](API-plugin)
 
-  (plugin)[_plugin]
+[question](API-question)
 
-  (question)[_question]
+[relationship](API-relationship)
 
-  (relationship)[_relationship]
+[repo](API-repo)
 
-  (repo)[_repo]
+[runner](API-runner)
 
-  (runner)[_runner]
+[schedule](API-schedule)
 
-  (schedule)[_schedule]
+[script](API-script)
 
-  (script)[_script]
+[series](API-series)
 
-  (series)[_series]
+[sheet](API-sheet)
 
-  (sheet)[_sheet]
+[structured](API-structured)
 
-  (structured)[_structured]
+[sys](API-sys)
 
-  (sys)[_sys]
+[table](API-table)
 
-  (table)[_table]
-
-  (user)[_user]
+[user](API-user)
 
